@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+@import "./styles/typography.css";
+@import "./styles/animations.css";
+@import "./styles/impact-reports.css";
+@import "./styles/components.css";
+
+@layer base {
+  body {
+    overflow-x: clip;
+    background-color: var(--color-warm-sand);
+    color: var(--color-deep-charcoal);
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+}

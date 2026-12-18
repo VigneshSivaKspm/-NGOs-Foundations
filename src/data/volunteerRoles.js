@@ -1,0 +1,87 @@
+export const VOLUNTEER_ROLES = [
+  {
+    id: 'vol-education',
+    title: 'Education Volunteer',
+    interest: 'Education',
+    preferences: ['Weekend activities', 'Educational activities'],
+    description: 'Support appropriately supervised community reading circles, notebook organisation and foundational learning activities.',
+    safeguardingNote: 'Requires orientation and adult supervision norms in any real-world educational setting.',
+  },
+  {
+    id: 'vol-event',
+    title: 'Community Event Volunteer',
+    interest: 'Community Development',
+    preferences: ['Weekend activities', 'Community events'],
+    description: 'Assist with welcoming community members, setting up seating and facilitating inclusive awareness gatherings.',
+    safeguardingNote: 'Follows clear event coordination and accessibility checklists.',
+  },
+  {
+    id: 'vol-environment',
+    title: 'Environmental Volunteer',
+    interest: 'Environment',
+    preferences: ['Weekend activities', 'Community events', 'Project-based participation'],
+    description: 'Participate in neighbourhood cleanliness awareness, sapling care routines and waste segregation demonstrations.',
+    safeguardingNote: 'Focused on practical local care and environmental safety guidelines.',
+  },
+  {
+    id: 'vol-creative',
+    title: 'Creative and Media Volunteer',
+    interest: 'Creative Communication',
+    preferences: ['Remote creative support', 'Project-based participation'],
+    description: 'Support illustrative awareness posters, accessible bilingual brochures and ethical storytelling documentation.',
+    safeguardingNote: 'Adheres strictly to informed consent and dignified representation principles.',
+  },
+  {
+    id: 'vol-skills',
+    title: 'Skill Development Volunteer',
+    interest: 'Skill Development',
+    preferences: ['Weekend activities', 'Educational activities', 'Project-based participation'],
+    description: 'Share foundational digital literacy, workplace communication or financial organisation concepts in structured workshops.',
+    safeguardingNote: 'Delivered within clearly scoped, non-commercial educational guidelines.',
+  },
+  {
+    id: 'vol-resources',
+    title: 'Resource Coordination Volunteer',
+    interest: 'Food Support',
+    preferences: ['Weekend activities', 'Community events'],
+    description: 'Help assemble educational stationery kits, sort food parcels respectfully and maintain transparent inventory checklists.',
+    safeguardingNote: 'Follows hygienic handling and respectful distribution workflows.',
+  },
+  {
+    id: 'vol-outreach',
+    title: 'Community Outreach Volunteer',
+    interest: 'General Volunteering',
+    preferences: ['Community events', 'Project-based participation'],
+    description: 'Support responsible neighbourhood communication, sharing accurate information about open community sessions.',
+    safeguardingNote: 'Trained in respectful listening and non-intrusive community communication.',
+  },
+  {
+    id: 'vol-accessibility',
+    title: 'Accessibility Support Volunteer',
+    interest: 'Accessibility',
+    preferences: ['Community events', 'Remote creative support', 'Project-based participation'],
+    description: 'Help review event layouts, readable signage and inclusive communication formats so activities welcome everyone.',
+    safeguardingNote: 'Guided by dignity, autonomy and universal accessibility principles.',
+  },
+];
+
+export const VOLUNTEER_INTEREST_OPTIONS = [
+  'All Interests',
+  'Education',
+  'Environment',
+  'Community Development',
+  'Food Support',
+  'Skill Development',
+  'Creative Communication',
+  'Accessibility',
+  'General Volunteering',
+];
+
+export const VOLUNTEER_PREFERENCE_OPTIONS = [
+  'All Preferences',
+  'Weekend activities',
+  'Community events',
+  'Remote creative support',
+  'Educational activities',
+  'Project-based participation',
+];
