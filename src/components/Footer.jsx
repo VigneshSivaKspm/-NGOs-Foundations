@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer className="bg-[#103832] text-[#F7F3E8] pt-16 pb-8 border-t border-[#1D6A61]/40">
       <div className="container-editorial">
-        {/* Top Organisation Statement */}
+        {/* Top Organisation Statements */}
         <div className="pb-12 mb-12 border-b border-white/15 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
             <p className="text-[12.5px] font-semibold uppercase tracking-[0.16em] text-[#E6B348] mb-3">
